@@ -1,0 +1,24 @@
+# Render Blueprint — https://render.com/docs/blueprint-spec
+# Use: Dashboard → New → Blueprint → connect this repo → Apply
+
+services:
+  - type: web
+    name: photron-web
+    runtime: node
+    region: frankfurt # change if you prefer another Render region
+    # plan: omitted — pick Free / Starter / … in the Render UI when the blueprint is applied
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    healthCheckPath: /
+    envVars:
+      - key: NODE_VERSION
+        value: "20.18.0"
+      - key: NODE_ENV
+        value: production
+      - key: NEXT_TELEMETRY_DISABLED
+        value: "1"
+      # Add in Render Dashboard → Environment (do not commit real secrets):
+      # ADMIN_PASSWORD = strong password (min 8 chars) — required for /admin catalogue saves
+      # Optional: NEXT_PUBLIC_SITE_URL=https://doposai.com after custom domain is live
+      # Optional: NEXT_PUBLIC_WHATSAPP_CHANNEL_URL if you override channel via env
+      # Optional: CATALOG_DATA_DIR = /data if you attach a persistent disk for catalog.json

@@ -1,0 +1,375 @@
+{
+  "version": 1,
+  "updatedAt": "2026-05-03T02:05:56.901Z",
+  "categories": [
+    {
+      "id": "hybrid-inverters-codi",
+      "title": "CODI Hybrid Inverters",
+      "subtitle": "CODI Energy hybrid solar inverters — confirm availability and parallel kits on WhatsApp.",
+      "brand": "CODI",
+      "heroImage": "https://codienergy.com/u_file/2409/products/21/d50173cf95.png",
+      "heroImageAlt": "CODI hybrid solar inverter (official product photography)",
+      "items": [
+        {
+          "id": "inv-15",
+          "name": "1.5kVA Hybrid",
+          "price": 130,
+          "currency": "USD",
+          "unit": "each"
+        },
+        {
+          "id": "inv-35",
+          "name": "3.5kVA Hybrid Inverter 24V",
+          "price": 180,
+          "currency": "USD",
+          "unit": "each"
+        },
+        {
+          "id": "inv-42",
+          "name": "4.2kVA Hybrid Inverter",
+          "price": 190,
+          "currency": "USD",
+          "unit": "each"
+        },
+        {
+          "id": "inv-62",
+          "name": "6.2kVA Hybrid",
+          "price": 280,
+          "currency": "USD",
+          "unit": "each"
+        },
+        {
+          "id": "inv-11",
+          "name": "11kVA Hybrid",
+          "price": 510,
+          "currency": "USD",
+          "unit": "each"
+        },
+        {
+          "id": "inv-11p",
+          "name": "11kVA Hybrid Inverter with parallel connection",
+          "price": 540,
+          "currency": "USD",
+          "unit": "each"
+        }
+      ]
+    },
+    {
+      "id": "batteries-codi",
+      "title": "CODI battery storage",
+      "subtitle": "Wall-mount and rack lithium options — pricing indicative; stock varies.",
+      "brand": "CODI",
+      "heroImage": "https://codienergy.com/u_file/2303/products/27/2fb3ccfa5d.jpg",
+      "heroImageAlt": "CODI lithium battery / wall-mount storage (official product photography)",
+      "items": [
+        {
+          "id": "bat-12v100-wm",
+          "name": "12V 100Ah",
+          "price": 190,
+          "currency": "USD",
+          "unit": "each",
+          "notes": "Wall mount"
+        },
+        {
+          "id": "bat-24v100-plastic",
+          "name": "24V 100Ah",
+          "price": 230,
+          "currency": "USD",
+          "unit": "each",
+          "notes": "Plastic casing"
+        },
+        {
+          "id": "bat-24v100-wm",
+          "name": "24V 100Ah",
+          "price": 290,
+          "currency": "USD",
+          "unit": "each",
+          "notes": "Wall mount"
+        },
+        {
+          "id": "bat-48v180",
+          "name": "48V 180Ah",
+          "price": 760,
+          "currency": "USD",
+          "unit": "each"
+        },
+        {
+          "id": "bat-48v300",
+          "name": "48V 300Ah",
+          "price": 1340,
+          "currency": "USD",
+          "unit": "each"
+        }
+      ]
+    },
+    {
+      "id": "protection-kit",
+      "title": "Protection kit",
+      "subtitle": "Distribution protection — box pricing.",
+      "items": [
+        {
+          "id": "prot-c32",
+          "name": "C32 breakers",
+          "price": 12,
+          "currency": "USD",
+          "unit": "per box",
+          "notes": "Box of 6 items"
+        },
+        {
+          "id": "prot-a63",
+          "name": "A63 breakers changeover",
+          "price": 28,
+          "currency": "USD",
+          "unit": "per box",
+          "notes": "Box of 4 items"
+        }
+      ]
+    },
+    {
+      "id": "solar-panels",
+      "title": "Solar panels",
+      "subtitle": "Poly/mono wattages — pallet and single pricing.",
+      "items": [
+        {
+          "id": "pan-120",
+          "name": "120W",
+          "price": 16,
+          "currency": "USD",
+          "unit": "per panel (pallet)",
+          "notes": "Pallet of 46 panels"
+        },
+        {
+          "id": "pan-160",
+          "name": "160W",
+          "price": 19,
+          "currency": "USD",
+          "unit": "per panel (pallet)",
+          "notes": "Pallet of 46 panels"
+        },
+        {
+          "id": "pan-470-pallet",
+          "name": "470W double glass",
+          "price": 66,
+          "currency": "USD",
+          "unit": "per panel (pallet)",
+          "notes": "Pallet price"
+        },
+        {
+          "id": "pan-470-single",
+          "name": "470W double glass",
+          "price": 70,
+          "currency": "USD",
+          "unit": "single",
+          "notes": "Singles $70 and below"
+        },
+        {
+          "id": "pan-585-pallet",
+          "name": "585W",
+          "price": 82,
+          "currency": "USD",
+          "unit": "per panel (pallet)",
+          "notes": "Pallet price"
+        },
+        {
+          "id": "pan-585-single",
+          "name": "585W",
+          "price": 85,
+          "currency": "USD",
+          "unit": "single",
+          "notes": "Single panel"
+        }
+      ]
+    },
+    {
+      "id": "power-inverters",
+      "title": "Power inverters",
+      "subtitle": "Compact modified / backup units.",
+      "items": [
+        {
+          "id": "pw-300",
+          "name": "300W (500VA)",
+          "price": 17,
+          "currency": "USD",
+          "unit": "each"
+        },
+        {
+          "id": "pw-500",
+          "name": "500W (1000VA)",
+          "price": 23,
+          "currency": "USD",
+          "unit": "each"
+        },
+        {
+          "id": "pw-800",
+          "name": "800W (1500VA)",
+          "price": 27,
+          "currency": "USD",
+          "unit": "each"
+        }
+      ]
+    },
+    {
+      "id": "charge-controllers-mppt-style",
+      "title": "Charge controllers (MPPT-style listing)",
+      "subtitle": "Individual controller pricing (12V / 24V / 48V options per model).",
+      "items": [
+        {
+          "id": "cc-10",
+          "name": "10A",
+          "price": 10,
+          "currency": "USD",
+          "unit": "each"
+        },
+        {
+          "id": "cc-20",
+          "name": "20A",
+          "price": 12,
+          "currency": "USD",
+          "unit": "each"
+        },
+        {
+          "id": "cc-30",
+          "name": "30A",
+          "price": 18,
+          "currency": "USD",
+          "unit": "each"
+        },
+        {
+          "id": "cc-40",
+          "name": "40A",
+          "price": 20,
+          "currency": "USD",
+          "unit": "each"
+        },
+        {
+          "id": "cc-50",
+          "name": "50A",
+          "price": 22,
+          "currency": "USD",
+          "unit": "each",
+          "notes": "12V, 24V, 48V"
+        },
+        {
+          "id": "cc-60",
+          "name": "60A",
+          "price": 25,
+          "currency": "USD",
+          "unit": "each",
+          "notes": "12V, 24V, 48V"
+        }
+      ]
+    },
+    {
+      "id": "pwm-dx-wholesale",
+      "title": "PWM controllers — DX series (wholesale box)",
+      "subtitle": "Solar charge controllers (12V/24V/48V auto) — box pricing.",
+      "items": [
+        {
+          "id": "dx-10",
+          "name": "PWM DX 10A",
+          "price": 310,
+          "currency": "USD",
+          "unit": "per box",
+          "notes": "50 pcs per box"
+        },
+        {
+          "id": "dx-20",
+          "name": "PWM DX 20A",
+          "price": 340,
+          "currency": "USD",
+          "unit": "per box",
+          "notes": "50 pcs per box"
+        },
+        {
+          "id": "dx-30",
+          "name": "PWM DX 30A",
+          "price": 550,
+          "currency": "USD",
+          "unit": "per box",
+          "notes": "50 pcs per box"
+        },
+        {
+          "id": "dx-40",
+          "name": "PWM DX 40A",
+          "price": 570,
+          "currency": "USD",
+          "unit": "per box",
+          "notes": "50 pcs per box"
+        },
+        {
+          "id": "dx-50",
+          "name": "PWM DX 50A",
+          "price": 610,
+          "currency": "USD",
+          "unit": "per box",
+          "notes": "40 pcs per box"
+        },
+        {
+          "id": "dx-60",
+          "name": "PWM DX 60A",
+          "price": 660,
+          "currency": "USD",
+          "unit": "per box",
+          "notes": "40 pcs per box"
+        }
+      ]
+    },
+    {
+      "id": "yjss-pwm",
+      "title": "YJSS PWM controllers",
+      "subtitle": "Entry-level PWM units.",
+      "items": [
+        {
+          "id": "yjss-10",
+          "name": "YJSS 10A",
+          "price": 4,
+          "currency": "USD",
+          "unit": "each"
+        },
+        {
+          "id": "yjss-20",
+          "name": "YJSS 20A",
+          "price": 5.5,
+          "currency": "USD",
+          "unit": "each"
+        },
+        {
+          "id": "yjss-30",
+          "name": "YJSS 30A",
+          "price": 7,
+          "currency": "USD",
+          "unit": "each"
+        }
+      ]
+    },
+    {
+      "id": "cabling-mounting",
+      "title": "Cabling, rails & accessories",
+      "subtitle": "Balance-of-system consumables.",
+      "items": [
+        {
+          "id": "clip-antitheft",
+          "name": "Antitheft clips",
+          "price": 0.5,
+          "currency": "USD",
+          "unit": "each"
+        },
+        {
+          "id": "dc-6mm-roll",
+          "name": "6mm DC cables",
+          "price": 80,
+          "currency": "USD",
+          "unit": "per roll",
+          "notes": "100m roll"
+        },
+        {
+          "id": "rail-6m",
+          "name": "6m solar rails",
+          "price": 12,
+          "currency": "USD",
+          "unit": "each"
+        }
+      ]
+    }
+  ]
+}
